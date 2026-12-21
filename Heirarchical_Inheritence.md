@@ -31,6 +31,85 @@ To write a Python program that uses **Hierarchical Inheritance** to input and di
 5. Display collected information using class methods.
 
 ## Program
-Add code here
-## Sample Output
+```
+class Details:
+    def __init__(self, name, age):
+        self.name = name
+        self.age = age
 
+    def getName(self):
+        return self.name
+
+    def getAge(self):
+        return self.age
+
+
+class Employee(Details):
+    def __init__(self, name, age, employee_id, department):
+        super().__init__(name, age)
+        self.employee_id = employee_id
+        self.department = department
+
+    def getEmployeeDetails(self):
+        print(f"Employee Name: {self.getName()}")
+        print(f"Age: {self.getAge()}")
+        print(f"Employee ID: {self.employee_id}")
+        print(f"Department: {self.department}")
+
+
+class Patient(Details):
+    def __init__(self, name, age, patient_id, ailment):
+        super().__init__(name, age)
+        self.patient_id = patient_id
+        self.ailment = ailment
+
+    def getPatientDetails(self):
+        print(f"Patient Name: {self.getName()}")
+        print(f"Age: {self.getAge()}")
+        print(f"Patient ID: {self.patient_id}")
+        print(f"Ailment: {self.ailment}")
+
+
+emp_name = input("Enter employee name: ")
+emp_age = int(input("Enter employee age: "))
+emp_id = input("Enter employee ID: ")
+emp_dept = input("Enter department: ")
+
+emp = Employee(emp_name, emp_age, emp_id, emp_dept)
+
+pat_name = input("Enter patient name: ")
+pat_age = int(input("Enter patient age: "))
+pat_id = input("Enter patient ID: ")
+pat_ailment = input("Enter ailment: ")
+
+pat = Patient(pat_name, pat_age, pat_id, pat_ailment)
+
+print("\n--- Employee Details ---")
+emp.getEmployeeDetails()
+
+print("\n--- Patient Details ---")
+pat.getPatientDetails()
+```
+## Sample Output
+```
+Enter employee name: Arjun
+Enter employee age: 29
+Enter employee ID: EMP104
+Enter department: Engineering
+Enter patient name: Meera
+Enter patient age: 34
+Enter patient ID: PAT209
+Enter ailment: Fever
+
+--- Employee Details ---
+Employee Name: Arjun
+Age: 29
+Employee ID: EMP104
+Department: Engineering
+
+--- Patient Details ---
+Patient Name: Meera
+Age: 34
+Patient ID: PAT209
+Ailment: Fever
+```
