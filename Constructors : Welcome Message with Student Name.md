@@ -38,4 +38,5 @@ s.show()
 ## Output
 <img width="691" height="359" alt="569491825-1df0ce4c-939a-471f-96aa-3d7ef7a90fef" src="https://github.com/user-attachments/assets/648b3c6d-6d74-42a1-9bd9-c120d4eec06f" />
 ## Result
+
 The program was executed successfully. A Student class with a default (non-parameterized) constructor was created, and it correctly displayed a welcome message using the user-provided name.
